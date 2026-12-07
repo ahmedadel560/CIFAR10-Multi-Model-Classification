@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+saved_models/resnet50_cifar10.pth
+
+saved_models/cifar10_using_resnet50.ipynb
